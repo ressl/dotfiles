@@ -1,4 +1,8 @@
 # dotfiles
+<!-- ressl-badges -->
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
+![Vim Script](https://img.shields.io/badge/Vim%20Script-199F4B)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 Sensible hacker defaults dotfiles for macOS.
 
