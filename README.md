@@ -1,65 +1,14 @@
-# dotfiles
+# macOS dotfiles
 
-Sensible hacker defaults dotfiles for macOS.
+My 2018 configuration for zsh, Neovim, iTerm2 and other macOS tools.
 
-## Getting Started
+> **Archived.** This project is preserved for reference and is no longer maintained.
 
-Copy the dotfiles into your home.
+These files reflect my workstation at the time. Check the individual settings before reusing them.
 
-### Prerequisites
+See the [project license](LICENSE).
 
-What things you need to install the software and how to install them
-
-* [zsh](http://www.zsh.org)
-* [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
-* [Homebrew](https://brew.sh)
-* [neovim](https://neovim.io)
-* [iTerm2](https://www.iterm2.com)
-* [chef](https://www.chef.io)
-
-### Installing
-
-Install the dotfiles:
-
-```
-cp -av ./.* ~/
-```
-
-## Running the tests
-
-
-### Break down into end to end tests
-
-
-### And coding style tests
-
-## Deployment
-
-## Built With
-
-* [neovim](https://neovim.io) - neovim
-
-## Contributing
-
-Please read [CONTRIBUTING](CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
-
-## Versioning
-
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/your/project/tags).
-
-## Authors
-
-* **Robert Ressl** - *Initial work* - [Robert Ressl](https://github.com/safematix)
-
-See also the list of [contributors](https://github.com/safematix/dotfiles/contributors) who participated in this project.
-
-## License
-
-This project is licensed under the GNU Affero General Public License v3.0 License - see the [LICENSE](LICENSE) file for details
-
-## Acknowledgments
-
-## Thanks to…
+## Credits
 
 * [laurenkt](https://github.com/laurenkt/) and her [zsh-vimto](https://github.com/laurenkt/zsh-vimto)
 * [Mathias Bynens](https://github.com/mathiasbynens/) and his [dotfiles repository](https://github.com/mathiasbynens/dotfiles)
